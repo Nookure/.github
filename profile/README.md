@@ -1,4 +1,4 @@
-![](https://i.imgur.com/K3cCWMH.png)
+![](./banner.webp)
 <h1 align="center">Welcome to Nookure</h1>
 <h3 align="center">Where your ideas turn code ⚙️</h3>
 
