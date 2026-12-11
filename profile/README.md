@@ -1,1 +1,1 @@
-![](./banner.webp)
+![](./banner_rounded.webp)
